@@ -1,0 +1,11 @@
+# MkDocs build output
+site/
+
+# Plugin caches (social cards, search)
+.cache/
+
+# Local virtualenv
+.venv/
+
+# OS cruft
+.DS_Store
